@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "id": "guide_onboarding",
+      "title": "🚀 Onboarding Guide — Set Up Mission Control",
+      "description": "Welcome to Mission Control! Follow these steps to complete your setup.\n\n**Note:** Webhook integration requires Tailscale Funnel. For now, Daneel can process tasks when you mention them in chat.",
+      "status": "permanent",
+      "project": "guides",
+      "tags": ["guide", "setup"],
+      "subtasks": [
+        { "id": "sub_001", "title": "1. Enable GitHub Pages: Settings → Pages → Branch: main → Save", "done": false },
+        { "id": "sub_002", "title": "2. Create GitHub Token: github.com/settings/tokens → Generate (classic) → Scope: repo", "done": false },
+        { "id": "sub_003", "title": "3. Connect Dashboard: Open your GitHub Pages URL → Click 'Connect GitHub' → Paste token", "done": false },
+        { "id": "sub_004", "title": "4. (Optional) Install Tailscale for webhook automation", "done": false }
+      ],
+      "priority": "high",
+      "comments": [],
+      "createdAt": "2026-02-04T08:04:00Z"
+    },
+    {
+      "id": "guide_user",
+      "title": "📖 User Guide — How to Use Mission Control",
+      "description": "Learn how to use Mission Control effectively.\n\n**Two ways to manage tasks:**\n• 👤 **You** — Use the Dashboard UI (drag & drop, buttons, forms)\n• 🤖 **Daneel** — Uses CLI scripts or edits tasks.json directly",
+      "status": "permanent",
+      "project": "guides",
+      "tags": ["guide", "help"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Columns: Permanent → Backlog → In Progress → Review → Done", "done": false },
+        { "id": "sub_002", "title": "Drag & Drop: Move tasks between columns", "done": false },
+        { "id": "sub_003", "title": "Click task card to edit details", "done": false },
+        { "id": "sub_004", "title": "Subtasks: Break work into smaller steps", "done": false },
+        { "id": "sub_005", "title": "Comments: Add notes and progress updates", "done": false }
+      ],
+      "priority": "medium",
+      "comments": [],
+      "createdAt": "2026-02-04T08:04:01Z"
+    }
+  ],
+  "projects": [
+    { "id": "guides", "name": "Guides", "color": "#10b981", "icon": "📚" },
+    { "id": "netmonitor-mac", "name": "NetMonitor (macOS)", "color": "#3b82f6", "icon": "🖥️" },
+    { "id": "netmonitor-ios", "name": "NetMonitor (iOS)", "color": "#8b5cf6", "icon": "📱" },
+    { "id": "general", "name": "General", "color": "#6b7280", "icon": "📁" }
+  ],
+  "activities": [
+    { "type": "created", "actor": "Daneel", "task": "Mission Control initialized", "time": "just now" }
+  ],
+  "lastUpdated": "2026-02-04T08:04:00Z"
+}
